@@ -278,6 +278,23 @@ img {
   display: block;
 }
 
+.hero-card.illustration {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
+  padding: 16px;
+}
+
+.hero-card.illustration img {
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.hero-card.illustration .hero-card-cap {
+  padding: 14px 2px 2px;
+  flex-wrap: wrap;
+}
+
 .hero-card-cap {
   padding: 14px 16px;
   font-size: 13.5px;
