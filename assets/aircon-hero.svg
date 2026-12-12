@@ -18,11 +18,11 @@
   <circle cx="358" cy="70" r="5" fill="#38bdf8" />
 
   <!-- 시원한 바람 -->
-  <g fill="none" stroke="url(#wave)" stroke-width="6" stroke-linecap="round">
-    <path d="M132 146c-14 22 14 34 0 56c-12 20 8 30 0 48" />
-    <path d="M196 152c-14 24 16 36 0 60c-14 22 10 32 0 52" />
-    <path d="M260 146c-14 22 14 34 0 56c-12 20 8 30 0 48" />
-    <path d="M324 152c-14 24 16 36 0 60c-14 22 10 32 0 52" />
+  <g fill="none" stroke="url(#wave)" stroke-width="7" stroke-linecap="round">
+    <path d="M138 148c-16 26 20 34 4 62c-10 18 4 24 0 38" />
+    <path d="M206 148c-16 26 20 34 4 62c-10 18 4 24 0 38" />
+    <path d="M274 148c-16 26 20 34 4 62c-10 18 4 24 0 38" />
+    <path d="M342 148c-16 26 20 34 4 62c-10 18 4 24 0 38" />
   </g>
 
   <!-- 눈꽃 -->
