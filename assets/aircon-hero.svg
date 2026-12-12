@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="에어컨에서 시원한 바람이 나오고 냉매 압력을 확인하는 그림">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f9ff" />
+      <stop offset="100%" stop-color="#a9dcf8" />
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <!-- 에어컨 본체 -->
+  <rect x="96" y="54" width="288" height="82" rx="18" fill="url(#body)" />
+  <rect x="96" y="62" width="288" height="22" rx="11" fill="#ffffff" opacity="0.65" />
+  <rect x="116" y="100" width="248" height="10" rx="5" fill="#0d1b32" opacity="0.3" />
+  <rect x="116" y="88" width="248" height="6" rx="3" fill="#0d1b32" opacity="0.14" />
+  <circle cx="358" cy="70" r="5" fill="#38bdf8" />
+
+  <!-- 시원한 바람 -->
+  <g fill="none" stroke="url(#wave)" stroke-width="6" stroke-linecap="round">
+    <path d="M132 146c-14 22 14 34 0 56c-12 20 8 30 0 48" />
+    <path d="M196 152c-14 24 16 36 0 60c-14 22 10 32 0 52" />
+    <path d="M260 146c-14 22 14 34 0 56c-12 20 8 30 0 48" />
+    <path d="M324 152c-14 24 16 36 0 60c-14 22 10 32 0 52" />
+  </g>
+
+  <!-- 눈꽃 -->
+  <g stroke="#facc15" stroke-width="5" stroke-linecap="round">
+    <path d="M62 214v46" />
+    <path d="M42 226l40 22" />
+    <path d="M42 248l40-22" />
+  </g>
+
+  <!-- 냉매 압력 게이지 -->
+  <g transform="translate(392 232)">
+    <circle r="44" fill="#071120" stroke="#38bdf8" stroke-width="3" />
+    <circle r="34" fill="none" stroke="#1e3a5f" stroke-width="2" />
+    <g stroke="#475569" stroke-width="3" stroke-linecap="round">
+      <path d="M0 -30v-7" />
+      <path d="M26 -15l6 -4" />
+      <path d="M26 15l6 4" />
+      <path d="M0 30v7" />
+      <path d="M-26 15l-6 4" />
+      <path d="M-26 -15l-6 -4" />
+    </g>
+    <g stroke="#facc15" stroke-width="4" stroke-linecap="round">
+      <path d="M0 0l16 -14" />
+    </g>
+    <circle r="4" fill="#facc15" />
+  </g>
+</svg>
