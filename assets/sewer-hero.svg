@@ -30,12 +30,12 @@
   <path d="M46 176q22-10 44 0t44 0t44 0t44 0t44 0t44 0t44 0t44 0" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" opacity="0.6" />
 
   <!-- 막힌 이물질 -->
-  <path d="M258 214C280 194 300 184 322 176" fill="none" stroke="#7a5a3c" stroke-width="9" stroke-linecap="round" />
-  <ellipse cx="318" cy="194" rx="33" ry="25" fill="#3b4a5e" />
-  <ellipse cx="358" cy="208" rx="23" ry="14" fill="#526176" />
-  <ellipse cx="286" cy="210" rx="19" ry="13" fill="#475569" />
-  <ellipse cx="318" cy="184" rx="14" ry="8" fill="#5f7086" opacity="0.75" />
-  <ellipse cx="364" cy="202" rx="8" ry="4" fill="#6b7d93" opacity="0.6" />
+  <path d="M258 214C280 194 300 184 322 176" fill="none" stroke="#8a6a48" stroke-width="9" stroke-linecap="round" />
+  <ellipse cx="318" cy="194" rx="33" ry="25" fill="#4a5b72" stroke="#6b7d93" stroke-width="2" />
+  <ellipse cx="358" cy="208" rx="23" ry="14" fill="#61738a" stroke="#7b8ca3" stroke-width="2" />
+  <ellipse cx="286" cy="210" rx="19" ry="13" fill="#55677d" stroke="#6b7d93" stroke-width="2" />
+  <ellipse cx="318" cy="184" rx="14" ry="8" fill="#788aa1" opacity="0.7" />
+  <ellipse cx="364" cy="202" rx="8" ry="4" fill="#8b9cb2" opacity="0.6" />
 
   <!-- 내시경 케이블과 카메라 -->
   <path d="M-8 138c62 0 108 30 172 30" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round" />
