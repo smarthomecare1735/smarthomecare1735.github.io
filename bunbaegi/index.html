@@ -38,6 +38,13 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap" />
 <link rel="stylesheet" href="/assets/site.css?v=20261212c" />
+<style>
+  .bg-gallery { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .bg-gallery .photo-card img { height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  @media (min-width: 760px) {
+    .bg-gallery { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  }
+</style>
 
 <script type="application/ld+json">
 {
@@ -324,6 +331,51 @@
           <h3>누수 · 밸브 점검</h3>
           <p>분배기 주변 물기와 굳은 밸브를 먼저 확인합니다.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-eyebrow">FIELD PHOTO</div>
+        <h2 class="sec-title">현장 작업 사진</h2>
+        <p class="sec-sub">분배기 교체·수리와 보일러 배관 청소 작업 사진입니다.</p>
+      </div>
+
+      <div class="bg-gallery">
+        <article class="photo-card">
+          <img src="/assets/bunbaegi-replace.jpg" width="1200" height="900" alt="노후 분배기를 스테인리스 분배기로 교체하고 배관을 연결한 현장" loading="lazy" />
+          <div class="photo-body">
+            <span class="photo-step">분배기 교체</span>
+            <h3>스테인리스 분배기 교체</h3>
+            <p>노후 분배기를 새 분배기로 바꾸고 방별 배관을 다시 연결했습니다.</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="/assets/bunbaegi-repair.jpg" width="1200" height="900" alt="기존 분배기의 밸브와 연결부를 수리·교체한 현장" loading="lazy" />
+          <div class="photo-body">
+            <span class="photo-step">분배기 수리</span>
+            <h3>밸브 · 연결부 수리</h3>
+            <p>기존 분배기의 밸브와 연결부를 분해해 수리·교체했습니다.</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="/assets/bunbaegi-flush.jpg" width="1200" height="900" alt="보일러 배관 청소 장비를 분배기에 연결한 현장" loading="lazy" />
+          <div class="photo-body">
+            <span class="photo-step">배관 청소</span>
+            <h3>보일러 배관 청소</h3>
+            <p>청소 장비를 분배기에 연결해 난방 배관 안의 물때·슬러지를 빼냅니다.</p>
+          </div>
+        </article>
+        <article class="photo-card">
+          <img src="/assets/bunbaegi-thermal.jpg" width="1200" height="900" alt="열화상 카메라로 방바닥 난방 온도를 확인하는 화면(23.8도)" loading="lazy" />
+          <div class="photo-body">
+            <span class="photo-step">온도 확인</span>
+            <h3>난방 온도 확인</h3>
+            <p>열화상 카메라로 방바닥 난방 온도를 확인합니다.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
