@@ -1255,3 +1255,67 @@ footer {
     padding: 7px 6px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   생활꿀팁 (LIVING TIPS) — 카드뉴스 갤러리 + 본문 (2026-12-27)
+   -------------------------------------------------------------------------- */
+.tips-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.tips-gallery .tips-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.tips-gallery .tips-card .photo-body {
+  padding: 16px 18px 18px;
+}
+
+.tips-gallery .tips-card .photo-body h3 {
+  line-height: 1.35;
+}
+
+.tips-prose {
+  margin-top: 16px;
+}
+
+.tips-prose h3:first-of-type {
+  margin-top: 16px;
+}
+
+.tips-note {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-left: 4px solid #f97316;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 12px 0 14px;
+}
+
+.tips-note strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #9a3412;
+  margin-bottom: 4px;
+}
+
+.tips-note p {
+  margin-bottom: 0;
+  font-size: 14.5px;
+  color: #7c2d12;
+}
+
+@media (min-width: 760px) {
+  .tips-gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
